@@ -10,7 +10,7 @@
 
 ## 1. Your Skill Transfer Map
 
-| Your Existing Strength (11 Yrs) | Direct AI & Architect Equivalent | New Skills You Need to Add |
+| Direct AI & Architect Equivalent | New Skills You Need to Add |
 | :--- | :--- | :--- |
 | **C# & OOP Business Logic** | Structured outputs, tool definitions, orchestration middleware | Handling non-deterministic model outputs safely |
 | **ASP.NET Core Web API** | AI API gateways, SSE streaming endpoints, MCP servers | Token streaming, fallbacks, prompt-injection defense |
